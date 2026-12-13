@@ -1,0 +1,17 @@
+row,site_or_app,platform,environment,media_type,reach_m,floor_cpm_inr,language,publisher_id,corrected_language,issue,confidence,action
+1,JioHotstar,Mobile OTT,"App, OTT",Video,330,218,"Hindi, English",jiohotstar,"Hindi, English",Same publisher on multiple rows; audience may overlap,High,Do not add reach across these rows
+2,JioHotstar,CTV,CTV,Video,130.4,260,"Hindi, English",jiohotstar,"Hindi, English",Same publisher on multiple rows; audience may overlap,High,Do not add reach across these rows
+3,facebook.com,Web,Web/mWeb,Display,315,80,English,meta,English,Unlikely to be buyable through DV360; same publisher as row 4 (Meta); audience may overlap,Medium,Verify before selling; do not add reach across these rows
+4,whatsapp.com,Web,Web/mWeb,Display,45,150,English,meta,English,Unlikely to be buyable through DV360; no known web display ads; same publisher as row 3 (Meta); audience may overlap,Medium,Verify before selling; do not add reach across these rows
+5,Netflix,CTV,CTV,Video,30,650,"Hindi, English",netflix,"Hindi, English",No obvious error,Unverified,Verify source
+6,bhaskar.com,Web,Web/mWeb,Display,31.5,60,Marathi,dainik_bhaskar,Hindi,Hindi publisher labelled Marathi; ads.txt lists Google DIRECT accounts,High,"Corrected to Hindi, pending confirmation"
+7,Dainik Bhaskar,App,App,Display,22.5,60,Hindi,dainik_bhaskar,Hindi,Same publisher on multiple rows; audience may overlap,High,Do not add reach across these rows
+8,Zee News,App,App,Display,9,60,Punjabi,zee_news,Hindi,Hindi news brand labelled Punjabi,High,"Corrected to Hindi, pending confirmation"
+9,ndtv.com,Web,Web/mWeb,Display,45,80,English,ndtv,English,Same publisher on multiple rows; audience may overlap,High,Do not add reach across these rows
+10,ndtv.in,Web,Web/mWeb,Display,18,60,English,ndtv,Hindi,Hindi site labelled English; Same publisher on multiple rows; audience may overlap,High,"Corrected to Hindi, pending confirmation; Do not add reach across these rows"
+11,NDTV,App,App,Display,12.2,80,"English, Hindi",ndtv,"English, Hindi",Same publisher on multiple rows; audience may overlap,High,Do not add reach across these rows
+12,Way2News,App,App,Display,13.5,60,Telugu,way2news,Telugu,"Language list looks incomplete (public sources cite eight languages); app-ads.txt confirms OWNERDOMAIN=way2news.com but has 9,158 entries including 81 separate Google DIRECT IDs, a pattern typical of a shared/SDK-templated file rather than one curated for this app",Medium,Keep rows separate; confirm app ID and language list; cross-check Google pub-IDs against sellers.json before trusting any single one as Way2News's own
+13,Way2News - Short News App,Mobile OTT,"App, OTT",Video,10,60,"Telugu, Tamil, + Hindi",way2news,"Telugu, Tamil, Hindi","Language list looks incomplete (public sources cite eight languages); app-ads.txt confirms OWNERDOMAIN=way2news.com but has 9,158 entries including 81 separate Google DIRECT IDs, a pattern typical of a shared/SDK-templated file rather than one curated for this app; malformed language list",Medium,Keep rows separate; confirm app ID and language list; cross-check Google pub-IDs against sellers.json before trusting any single one as Way2News's own
+14,dailyhunt.in,Web,Web/mWeb,Display,13.5,60,Multilingual,dailyhunt,,Multilingual cannot be filtered,High,Request language list
+15,Roblox,App,App,Display,7.2,60,English,roblox,English,Large under-18 audience,Medium,Brand safety review
+16,sarkariresult.com,Web,Web/mWeb,Display,27,60,Hindi,sarkariresult,Hindi,No obvious error,Unverified,Verify source
